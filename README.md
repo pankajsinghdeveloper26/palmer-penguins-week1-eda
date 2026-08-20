@@ -1,7 +1,6 @@
 # Palmer Penguins — Data Cleaning, Preprocessing & EDA (Week 1 Internship Task)
 
-**Author:** Pankaj Singh
-**Program:** BCA (Data Analytics / Data Science), J.C. Bose University of Science and Technology, YMCA
+
 **Internship:** Digital Infrastructure Management (Aug 2025 – Present)
 **Tools:** R 4.x, RStudio, tidyverse, recipes, corrr, palmerpenguins, janitor
 
